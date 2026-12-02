@@ -457,7 +457,7 @@ button, input, textarea, select {
   border-radius: 18px;
   background:
     linear-gradient(0deg, rgba(18, 50, 74, 0.12), rgba(18, 50, 74, 0.04)),
-    url("https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1100&q=85") center / cover;
+    url("assets/Dan-Pharm.jpeg") center / cover;
 }
 
 .feature-copy p:not(.eyebrow) {
